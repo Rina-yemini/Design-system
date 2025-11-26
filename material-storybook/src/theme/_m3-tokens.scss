@@ -1,0 +1,297 @@
+// Material Design 3 Design Tokens
+// This file provides M3 design tokens as Sass variables and CSS custom properties
+// Based on Material Design 3 specifications with MOLSA Brand customization
+
+@use '@angular/material' as mat;
+@use './brand-tokens' as brand;
+
+// ============================================================================
+// COLOR SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 uses a tonal color palette system with specific roles
+// Now using MOLSA brand colors instead of Angular Material defaults
+
+// Primary colors (main brand color - MOLSA Purple)
+$md-sys-color-primary: brand.$brand-color-primary;
+$md-sys-color-on-primary: brand.$brand-color-on-primary;
+$md-sys-color-primary-container: brand.$brand-color-primary-container;
+$md-sys-color-on-primary-container: brand.$brand-color-on-primary-container;
+
+// Secondary colors (accent color - MOLSA Purple Accent)
+$md-sys-color-secondary: brand.$brand-color-secondary;
+$md-sys-color-on-secondary: brand.$brand-color-on-secondary;
+$md-sys-color-secondary-container: brand.$brand-color-secondary-container;
+$md-sys-color-on-secondary-container: brand.$brand-color-on-secondary-container;
+
+// Tertiary colors (additional accent - MOLSA Teal)
+$md-sys-color-tertiary: brand.$brand-color-tertiary;
+$md-sys-color-on-tertiary: brand.$brand-color-on-tertiary;
+$md-sys-color-tertiary-container: brand.$brand-color-tertiary-container;
+$md-sys-color-on-tertiary-container: brand.$brand-color-on-tertiary-container;
+
+// Error colors
+$md-sys-color-error: brand.$brand-color-error;
+$md-sys-color-on-error: brand.$brand-color-on-error;
+$md-sys-color-error-container: brand.$brand-color-error-container;
+$md-sys-color-on-error-container: brand.$brand-color-on-error-container;
+
+// Surface colors (backgrounds)
+$md-sys-color-surface: brand.$brand-color-surface;
+$md-sys-color-on-surface: brand.$brand-color-on-surface;
+$md-sys-color-surface-variant: brand.$brand-color-surface-variant;
+$md-sys-color-on-surface-variant: brand.$brand-color-on-surface-variant;
+$md-sys-color-surface-container: brand.$brand-color-surface-container;
+$md-sys-color-surface-container-high: brand.$brand-color-surface-container-high;
+$md-sys-color-surface-container-highest: brand.$brand-color-surface-container-highest;
+$md-sys-color-surface-container-low: brand.$brand-color-surface-container-low;
+$md-sys-color-surface-container-lowest: brand.$brand-color-surface-container-lowest;
+
+// Outline colors
+$md-sys-color-outline: brand.$brand-color-outline;
+$md-sys-color-outline-variant: brand.$brand-color-outline-variant;
+
+// Inverse colors
+$md-sys-color-inverse-surface: brand.$brand-color-inverse-surface;
+$md-sys-color-inverse-on-surface: brand.$brand-color-inverse-on-surface;
+$md-sys-color-inverse-primary: brand.$brand-color-inverse-primary;
+
+// Background color
+$md-sys-color-background: brand.$brand-color-background;
+$md-sys-color-on-background: brand.$brand-color-on-background;
+
+// Warning colors (Extended color for MOLSA)
+$md-sys-color-warning: brand.$brand-color-warning;
+$md-sys-color-on-warning: brand.$brand-color-on-warning;
+$md-sys-color-warning-container: brand.$brand-color-warning-container;
+$md-sys-color-on-warning-container: brand.$brand-color-on-warning-container;
+
+// State layer opacities (for hover, focus, press states)
+$md-sys-state-hover-opacity: brand.$brand-state-hover-opacity;
+$md-sys-state-focus-opacity: brand.$brand-state-focus-opacity;
+$md-sys-state-pressed-opacity: brand.$brand-state-pressed-opacity;
+$md-sys-state-dragged-opacity: brand.$brand-state-dragged-opacity;
+
+// ============================================================================
+// ELEVATION SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 elevation levels (0-5) - Using MOLSA brand values
+$md-sys-elevation-0: brand.$brand-elevation-0;
+$md-sys-elevation-1: brand.$brand-elevation-1;
+$md-sys-elevation-2: brand.$brand-elevation-2;
+$md-sys-elevation-3: brand.$brand-elevation-3;
+$md-sys-elevation-4: brand.$brand-elevation-4;
+$md-sys-elevation-5: brand.$brand-elevation-5;
+
+// ============================================================================
+// SHAPE SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 corner radius scale - Using MOLSA brand values
+$md-sys-shape-corner-none: brand.$brand-shape-corner-none;
+$md-sys-shape-corner-extra-small: brand.$brand-shape-corner-extra-small;
+$md-sys-shape-corner-small: brand.$brand-shape-corner-small;
+$md-sys-shape-corner-medium: brand.$brand-shape-corner-medium;
+$md-sys-shape-corner-large: brand.$brand-shape-corner-large;
+$md-sys-shape-corner-extra-large: brand.$brand-shape-corner-extra-large;
+$md-sys-shape-corner-full: brand.$brand-shape-corner-full;
+
+// ============================================================================
+// TYPOGRAPHY SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 type scale - Using MOLSA brand typography (Inter + Roboto)
+
+// Display Styles
+$md-sys-typescale-display-large-font: brand.$brand-typescale-display-large-font;
+$md-sys-typescale-display-large-size: brand.$brand-typescale-display-large-size;
+$md-sys-typescale-display-large-line-height: brand.$brand-typescale-display-large-line-height;
+$md-sys-typescale-display-large-weight: brand.$brand-typescale-display-large-weight;
+
+$md-sys-typescale-display-medium-font: brand.$brand-typescale-display-medium-font;
+$md-sys-typescale-display-medium-size: brand.$brand-typescale-display-medium-size;
+$md-sys-typescale-display-medium-line-height: brand.$brand-typescale-display-medium-line-height;
+$md-sys-typescale-display-medium-weight: brand.$brand-typescale-display-medium-weight;
+
+$md-sys-typescale-display-small-font: brand.$brand-typescale-display-small-font;
+$md-sys-typescale-display-small-size: brand.$brand-typescale-display-small-size;
+$md-sys-typescale-display-small-line-height: brand.$brand-typescale-display-small-line-height;
+$md-sys-typescale-display-small-weight: brand.$brand-typescale-display-small-weight;
+
+// Headline Styles
+$md-sys-typescale-headline-large-font: brand.$brand-typescale-headline-large-font;
+$md-sys-typescale-headline-large-size: brand.$brand-typescale-headline-large-size;
+$md-sys-typescale-headline-large-line-height: brand.$brand-typescale-headline-large-line-height;
+$md-sys-typescale-headline-large-weight: brand.$brand-typescale-headline-large-weight;
+
+$md-sys-typescale-headline-medium-font: brand.$brand-typescale-headline-medium-font;
+$md-sys-typescale-headline-medium-size: brand.$brand-typescale-headline-medium-size;
+$md-sys-typescale-headline-medium-line-height: brand.$brand-typescale-headline-medium-line-height;
+$md-sys-typescale-headline-medium-weight: brand.$brand-typescale-headline-medium-weight;
+
+$md-sys-typescale-headline-small-font: brand.$brand-typescale-headline-small-font;
+$md-sys-typescale-headline-small-size: brand.$brand-typescale-headline-small-size;
+$md-sys-typescale-headline-small-line-height: brand.$brand-typescale-headline-small-line-height;
+$md-sys-typescale-headline-small-weight: brand.$brand-typescale-headline-small-weight;
+
+// Title Styles
+$md-sys-typescale-title-large-font: brand.$brand-typescale-title-large-font;
+$md-sys-typescale-title-large-size: brand.$brand-typescale-title-large-size;
+$md-sys-typescale-title-large-line-height: brand.$brand-typescale-title-large-line-height;
+$md-sys-typescale-title-large-weight: brand.$brand-typescale-title-large-weight;
+
+$md-sys-typescale-title-medium-font: brand.$brand-typescale-title-medium-font;
+$md-sys-typescale-title-medium-size: brand.$brand-typescale-title-medium-size;
+$md-sys-typescale-title-medium-line-height: brand.$brand-typescale-title-medium-line-height;
+$md-sys-typescale-title-medium-weight: brand.$brand-typescale-title-medium-weight;
+
+$md-sys-typescale-title-small-font: brand.$brand-typescale-title-small-font;
+$md-sys-typescale-title-small-size: brand.$brand-typescale-title-small-size;
+$md-sys-typescale-title-small-line-height: brand.$brand-typescale-title-small-line-height;
+$md-sys-typescale-title-small-weight: brand.$brand-typescale-title-small-weight;
+
+// Body Styles
+$md-sys-typescale-body-large-font: brand.$brand-typescale-body-large-font;
+$md-sys-typescale-body-large-size: brand.$brand-typescale-body-large-size;
+$md-sys-typescale-body-large-line-height: brand.$brand-typescale-body-large-line-height;
+$md-sys-typescale-body-large-weight: brand.$brand-typescale-body-large-weight;
+
+$md-sys-typescale-body-medium-font: brand.$brand-typescale-body-medium-font;
+$md-sys-typescale-body-medium-size: brand.$brand-typescale-body-medium-size;
+$md-sys-typescale-body-medium-line-height: brand.$brand-typescale-body-medium-line-height;
+$md-sys-typescale-body-medium-weight: brand.$brand-typescale-body-medium-weight;
+
+$md-sys-typescale-body-small-font: brand.$brand-typescale-body-small-font;
+$md-sys-typescale-body-small-size: brand.$brand-typescale-body-small-size;
+$md-sys-typescale-body-small-line-height: brand.$brand-typescale-body-small-line-height;
+$md-sys-typescale-body-small-weight: brand.$brand-typescale-body-small-weight;
+
+// Label Styles
+$md-sys-typescale-label-large-font: brand.$brand-typescale-label-large-font;
+$md-sys-typescale-label-large-size: brand.$brand-typescale-label-large-size;
+$md-sys-typescale-label-large-line-height: brand.$brand-typescale-label-large-line-height;
+$md-sys-typescale-label-large-weight: brand.$brand-typescale-label-large-weight;
+
+$md-sys-typescale-label-medium-font: brand.$brand-typescale-label-medium-font;
+$md-sys-typescale-label-medium-size: brand.$brand-typescale-label-medium-size;
+$md-sys-typescale-label-medium-line-height: brand.$brand-typescale-label-medium-line-height;
+$md-sys-typescale-label-medium-weight: brand.$brand-typescale-label-medium-weight;
+
+$md-sys-typescale-label-small-font: brand.$brand-typescale-label-small-font;
+$md-sys-typescale-label-small-size: brand.$brand-typescale-label-small-size;
+$md-sys-typescale-label-small-line-height: brand.$brand-typescale-label-small-line-height;
+$md-sys-typescale-label-small-weight: brand.$brand-typescale-label-small-weight;
+
+// ============================================================================
+// SPACING SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 spacing scale (4dp grid) - Using MOLSA brand values
+$md-sys-spacing-0: brand.$brand-spacing-0;
+$md-sys-spacing-1: brand.$brand-spacing-1;
+$md-sys-spacing-2: brand.$brand-spacing-2;
+$md-sys-spacing-3: brand.$brand-spacing-3;
+$md-sys-spacing-4: brand.$brand-spacing-4;
+$md-sys-spacing-5: brand.$brand-spacing-5;
+$md-sys-spacing-6: brand.$brand-spacing-6;
+$md-sys-spacing-7: brand.$brand-spacing-7;
+$md-sys-spacing-8: brand.$brand-spacing-8;
+$md-sys-spacing-10: brand.$brand-spacing-10;
+$md-sys-spacing-12: brand.$brand-spacing-12;
+
+// ============================================================================
+// MOTION SYSTEM - MOLSA BRAND
+// ============================================================================
+// M3 motion durations - Using MOLSA brand values
+$md-sys-motion-duration-short1: brand.$brand-motion-duration-short1;
+$md-sys-motion-duration-short2: brand.$brand-motion-duration-short2;
+$md-sys-motion-duration-short3: brand.$brand-motion-duration-short3;
+$md-sys-motion-duration-short4: brand.$brand-motion-duration-short4;
+$md-sys-motion-duration-medium1: brand.$brand-motion-duration-medium1;
+$md-sys-motion-duration-medium2: brand.$brand-motion-duration-medium2;
+$md-sys-motion-duration-medium3: brand.$brand-motion-duration-medium3;
+$md-sys-motion-duration-medium4: brand.$brand-motion-duration-medium4;
+$md-sys-motion-duration-long1: brand.$brand-motion-duration-long1;
+$md-sys-motion-duration-long2: brand.$brand-motion-duration-long2;
+$md-sys-motion-duration-long3: brand.$brand-motion-duration-long3;
+$md-sys-motion-duration-long4: brand.$brand-motion-duration-long4;
+
+// M3 motion easing curves - Using MOLSA brand values
+$md-sys-motion-easing-standard: brand.$brand-motion-easing-standard;
+$md-sys-motion-easing-emphasized: brand.$brand-motion-easing-emphasized;
+$md-sys-motion-easing-emphasized-decelerate: brand.$brand-motion-easing-emphasized-decelerate;
+$md-sys-motion-easing-emphasized-accelerate: brand.$brand-motion-easing-emphasized-accelerate;
+$md-sys-motion-easing-legacy: brand.$brand-motion-easing-legacy;
+
+// ============================================================================
+// COMPONENT-SPECIFIC TOKENS - MOLSA BRAND
+// ============================================================================
+
+// Button tokens - Using MOLSA brand values
+$md-comp-button-height: brand.$brand-comp-button-height;
+$md-comp-button-small-height: brand.$brand-comp-button-small-height;
+$md-comp-button-padding-horizontal: brand.$brand-comp-button-padding-horizontal;
+$md-comp-button-padding-horizontal-with-icon: brand.$brand-comp-button-padding-horizontal-with-icon;
+$md-comp-button-icon-size: brand.$brand-comp-button-icon-size;
+$md-comp-button-shape: brand.$brand-comp-button-shape;
+
+// Radio button tokens - Using MOLSA brand values
+$md-comp-radio-size: brand.$brand-comp-radio-size;
+$md-comp-radio-icon-size: brand.$brand-comp-radio-icon-size;
+$md-comp-radio-state-layer-size: brand.$brand-comp-radio-state-layer-size;
+
+// Card tokens - Using MOLSA brand values
+$md-comp-card-shape: brand.$brand-comp-card-shape;
+$md-comp-card-elevation: brand.$brand-comp-card-elevation;
+$md-comp-card-elevated-elevation: brand.$brand-comp-card-elevated-elevation;
+$md-comp-card-filled-elevation: brand.$brand-comp-card-filled-elevation;
+$md-comp-card-outlined-elevation: brand.$brand-comp-card-outlined-elevation;
+
+// ============================================================================
+// MIXINS FOR STATE LAYERS
+// ============================================================================
+
+@mixin state-layer($color, $opacity: $md-sys-state-hover-opacity) {
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: $color;
+    opacity: $opacity;
+    border-radius: inherit;
+    pointer-events: none;
+    transition: opacity $md-sys-motion-duration-short2 $md-sys-motion-easing-standard;
+  }
+}
+
+@mixin hover-state-layer($color) {
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: $color;
+    opacity: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    transition: opacity $md-sys-motion-duration-short2 $md-sys-motion-easing-standard;
+  }
+  
+  &:hover::before {
+    opacity: $md-sys-state-hover-opacity;
+  }
+  
+  &:focus-visible::before {
+    opacity: $md-sys-state-focus-opacity;
+  }
+  
+  &:active::before {
+    opacity: $md-sys-state-pressed-opacity;
+  }
+}
+
+// Ripple effect container
+@mixin ripple-container() {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+

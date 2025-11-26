@@ -1,0 +1,93 @@
+
+// Material Design 3 Theme Configuration - MOLSA Brand
+// This file sets up the M3 theme for Angular Material with MOLSA brand tokens
+
+// Import Angular Material
+@use '@angular/material' as mat;
+
+// Import MOLSA Brand Tokens
+@use './theme/brand-tokens' as brand;
+@use './theme/m3-tokens' as m3;
+
+// Import Google Fonts - MOLSA Brand (Inter + Roboto)
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+html {
+  // Configure Material Design 3 theme with MOLSA brand colors and typography
+  @include mat.theme((
+    color: (
+      primary: mat.$violet-palette,  // MOLSA Primary Purple
+      secondary: mat.$violet-palette,  // MOLSA Secondary
+      tertiary: mat.$cyan-palette,  // MOLSA Tertiary Teal
+    ),
+    typography: (
+      plain-family: brand.$brand-font-family-secondary,  // Roboto
+      brand-family: brand.$brand-font-family-primary,     // Inter
+      bold-weight: brand.$brand-font-weight-bold,
+      medium-weight: brand.$brand-font-weight-medium,
+      regular-weight: brand.$brand-font-weight-regular,
+    ),
+    density: 0,
+  ));
+  
+  // Apply MOLSA brand colors as CSS custom properties
+  --brand-primary: #{brand.$brand-color-primary};
+  --brand-on-primary: #{brand.$brand-color-on-primary};
+  --brand-secondary: #{brand.$brand-color-secondary};
+  --brand-on-secondary: #{brand.$brand-color-on-secondary};
+  --brand-tertiary: #{brand.$brand-color-tertiary};
+  --brand-on-tertiary: #{brand.$brand-color-on-tertiary};
+  --brand-surface: #{brand.$brand-color-surface};
+  --brand-on-surface: #{brand.$brand-color-on-surface};
+  --brand-background: #{brand.$brand-color-background};
+  --brand-on-background: #{brand.$brand-color-on-background};
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  // Default to light color scheme (M3 supports color-scheme: light dark for auto-switching)
+  color-scheme: light;
+
+  // Use MOLSA brand colors
+  background-color: brand.$brand-color-background;
+  color: brand.$brand-color-on-background;
+  
+  // MOLSA Brand Typography - Inter for display, Roboto for body
+  font-family: brand.$brand-font-family-secondary;
+  font-size: brand.$brand-typescale-body-medium-size;
+  font-weight: brand.$brand-typescale-body-medium-weight;
+  line-height: brand.$brand-typescale-body-medium-line-height;
+  
+  // Smooth font rendering
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Global focus styles for accessibility (M3 compliant with MOLSA brand)
+*:focus-visible {
+  outline: 2px solid brand.$brand-color-primary;
+  outline-offset: 2px;
+  border-radius: brand.$brand-shape-corner-extra-small;
+}
+
+// Remove default button styles to allow custom M3 styling
+button {
+  font-family: inherit;
+}
+
+// Material Icons default size
+.material-icons {
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

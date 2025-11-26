@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/storybook",
+    "types": []
+  },
+  "include": [
+    ".storybook/preview.ts",
+    "src/**/*.stories.ts",
+    "src/**/*.stories.tsx",
+    "src/**/*.stories.mdx"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts"
+  ]
+}
+

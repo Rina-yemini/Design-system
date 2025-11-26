@@ -1,0 +1,394 @@
+{
+  "Static": {
+    "Title Large": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      }
+    },
+    "Title Medium": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Bold}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1.125rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      }
+    },
+    "Title Small": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Bold}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      }
+    },
+    "Label Large": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Bold}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "0.875rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      }
+    },
+    "Label Medium": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Bold}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1rem"
+      }
+    },
+    "Label Small": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Bold}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1rem"
+      }
+    },
+    "Headline Small": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "2rem"
+      }
+    },
+    "Headline Medium": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "2rem"
+      }
+    },
+    "Headline Large": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      }
+    },
+    "Display Small": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "3rem"
+      }
+    },
+    "Display Medium": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "3rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "3.75rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      }
+    },
+    "Display Large": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Brand}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "3.75rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "4.5rem"
+      }
+    },
+    "Body Large": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0.031rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      }
+    },
+    "Body Medium": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "0.875rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0.016rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      }
+    },
+    "Body Small": {
+      "Font": {
+        "$type": "text",
+        "$value": "{Static.Font.Plain}"
+      },
+      "Weight": {
+        "$type": "text",
+        "$value": "{Static.Weight.Regular}"
+      },
+      "Weight-emphasized": {
+        "$type": "text",
+        "$value": "{Static.Weight.Medium}"
+      },
+      "Size": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "Tracking": {
+        "$type": "dimension",
+        "$value": "0.025rem"
+      },
+      "Line Height": {
+        "$type": "dimension",
+        "$value": "1rem"
+      }
+    }
+  }
+}

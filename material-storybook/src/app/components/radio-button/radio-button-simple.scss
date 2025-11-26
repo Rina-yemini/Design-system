@@ -1,0 +1,87 @@
+// Material Design 3 Radio Button - Simplified
+// Using MOLSA Brand Tokens
+
+@use '../../../theme/m3-tokens' as m3;
+
+.radio-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  width: m3.$md-comp-radio-state-layer-size;
+  height: m3.$md-comp-radio-state-layer-size;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  transition: background-color m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-standard;
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    pointer-events: none;
+  }
+
+  &__circle {
+    position: relative;
+    width: m3.$md-comp-radio-size;
+    height: m3.$md-comp-radio-size;
+    border-radius: 50%;
+    border: 2px solid m3.$md-sys-color-on-surface-variant;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-emphasized;
+  }
+
+  &__inner {
+    width: m3.$md-comp-radio-icon-size;
+    height: m3.$md-comp-radio-icon-size;
+    border-radius: 50%;
+    background-color: transparent;
+    transform: scale(0);
+    transition: all m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-emphasized;
+  }
+
+  &--checked {
+    .radio-button__circle {
+      border-color: m3.$md-sys-color-primary;
+    }
+
+    .radio-button__inner {
+      background-color: m3.$md-sys-color-primary;
+      transform: scale(1);
+    }
+  }
+
+  &:hover:not(&--disabled) {
+    background-color: rgba(m3.$md-sys-color-on-surface, m3.$md-sys-state-hover-opacity);
+  }
+
+  &:hover:not(&--disabled)#{&--checked} {
+    background-color: rgba(m3.$md-sys-color-primary, m3.$md-sys-state-hover-opacity);
+  }
+
+  &:focus-within:not(&--disabled) {
+    background-color: rgba(m3.$md-sys-color-on-surface, m3.$md-sys-state-focus-opacity);
+    outline: 2px solid m3.$md-sys-color-primary;
+    outline-offset: 2px;
+  }
+
+  &:focus-within:not(&--disabled)#{&--checked} {
+    background-color: rgba(m3.$md-sys-color-primary, m3.$md-sys-state-focus-opacity);
+  }
+
+  &--disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.38;
+  }
+}
+

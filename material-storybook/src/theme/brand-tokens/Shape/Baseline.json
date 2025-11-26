@@ -1,0 +1,44 @@
+{
+  "Corner": {
+    "None": {
+      "$type": "dimension",
+      "$value": "0rem"
+    },
+    "Extra-small": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "Small": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "Medium": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "Large": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "Extra-large": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "Full": {
+      "$type": "dimension",
+      "$value": "62.5rem"
+    },
+    "Large-increased": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "Extra-large-increased": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "Extra-extra-large": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    }
+  }
+}

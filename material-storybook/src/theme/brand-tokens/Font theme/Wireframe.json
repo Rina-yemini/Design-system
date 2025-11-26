@@ -1,0 +1,38 @@
+{
+  "Static": {
+    "Font": {
+      "Brand": {
+        "$type": "text",
+        "$value": "Flow Circular"
+      },
+      "Plain": {
+        "$type": "text",
+        "$value": "Flow Circular"
+      }
+    },
+    "Weight": {
+      "Regular": {
+        "$type": "text",
+        "$value": "Regular"
+      },
+      "Medium": {
+        "$type": "text",
+        "$value": "Regular"
+      },
+      "Bold": {
+        "$type": "text",
+        "$value": "Regular"
+      }
+    }
+  },
+  "Tracking": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "0rem"
+    },
+    "None": {
+      "$type": "dimension",
+      "$value": "0rem"
+    }
+  }
+}

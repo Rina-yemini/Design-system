@@ -1,0 +1,18 @@
+{
+  "tokenSetOrder": [
+    "core",
+    "light",
+    "dark",
+    "theme",
+    "MOLSA/Light",
+    "MOLSA/Light High Contrast",
+    "MOLSA/Light Medium Contrast",
+    "MOLSA/Dark",
+    "MOLSA/Dark High Contrast",
+    "MOLSA/Dark Medium Contrast",
+    "Font theme/Baseline",
+    "Font theme/Wireframe",
+    "Typescale/Baseline",
+    "Shape/Baseline"
+  ]
+}

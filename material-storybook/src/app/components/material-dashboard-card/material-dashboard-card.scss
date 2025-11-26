@@ -1,0 +1,111 @@
+// Material Design 3 Dashboard Card Component
+// Using MOLSA Brand Tokens
+
+@use '../../../theme/m3-tokens' as m3;
+
+::ng-deep mat-card {
+  width: 100%;
+  max-width: 400px;
+  
+  &.mat-mdc-card {
+    padding: m3.$md-sys-spacing-4 !important;
+    border-radius: m3.$md-comp-card-shape !important;
+  }
+  
+  &[appearance="outlined"] {
+    border: 1px solid m3.$md-sys-color-outline-variant;
+    box-shadow: m3.$md-comp-card-outlined-elevation;
+  }
+  
+  &[appearance="raised"] {
+    border: none;
+    box-shadow: m3.$md-comp-card-elevated-elevation;
+    background-color: m3.$md-sys-color-surface-container-low;
+  }
+}
+
+.card-avatar {
+  height: 48px;
+  width: 48px;
+  border-radius: m3.$md-sys-shape-corner-medium;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: m3.$md-sys-color-secondary-container;
+  color: m3.$md-sys-color-on-secondary-container;
+  transition: background-color m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-standard,
+              color m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-standard;
+  
+  mat-icon {
+    font-size: m3.$md-sys-spacing-6;
+    width: m3.$md-sys-spacing-6;
+    height: m3.$md-sys-spacing-6;
+  }
+}
+
+.card-avatar--elevated {
+  background: m3.$md-sys-color-primary-container;
+  color: m3.$md-sys-color-on-primary-container;
+  box-shadow: m3.$md-sys-elevation-1;
+}
+
+::ng-deep mat-card-header {
+  gap: m3.$md-sys-spacing-4;
+  margin-bottom: m3.$md-sys-spacing-3 !important;
+  
+  mat-card-title {
+    font-family: m3.$md-sys-typescale-title-large-font !important;
+    font-size: m3.$md-sys-typescale-title-large-size !important;
+    font-weight: m3.$md-sys-typescale-title-large-weight !important;
+    line-height: m3.$md-sys-typescale-title-large-line-height !important;
+    color: m3.$md-sys-color-on-surface !important;
+    margin: 0 !important;
+  }
+  
+  mat-card-subtitle {
+    font-family: m3.$md-sys-typescale-body-medium-font !important;
+    font-size: m3.$md-sys-typescale-body-medium-size !important;
+    font-weight: m3.$md-sys-typescale-body-medium-weight !important;
+    line-height: m3.$md-sys-typescale-body-medium-line-height !important;
+    color: m3.$md-sys-color-on-surface-variant !important;
+    margin: 0 !important;
+  }
+}
+
+::ng-deep mat-card-content {
+  padding: m3.$md-sys-spacing-4 0 !important;
+  margin: 0 !important;
+}
+
+.metric {
+  font-family: m3.$md-sys-typescale-display-medium-font;
+  font-size: m3.$md-sys-typescale-display-medium-size;
+  font-weight: m3.$md-sys-typescale-display-medium-weight;
+  line-height: m3.$md-sys-typescale-display-medium-line-height;
+  color: m3.$md-sys-color-on-surface;
+  margin-block: m3.$md-sys-spacing-4;
+  letter-spacing: -0.5px;
+}
+
+::ng-deep mat-card-actions {
+  padding: m3.$md-sys-spacing-2 0 0 !important;
+  margin: 0 !important;
+  
+  button {
+    margin: 0 !important;
+    font-family: m3.$md-sys-typescale-label-large-font !important;
+    font-size: m3.$md-sys-typescale-label-large-size !important;
+    font-weight: m3.$md-sys-typescale-label-large-weight !important;
+    line-height: m3.$md-sys-typescale-label-large-line-height !important;
+  }
+}
+
+::ng-deep mat-progress-bar {
+  margin-top: m3.$md-sys-spacing-3;
+  border-radius: m3.$md-sys-shape-corner-full;
+  height: m3.$md-sys-spacing-2;
+  
+  .mdc-linear-progress__bar-inner {
+    border-radius: m3.$md-sys-shape-corner-full;
+  }
+}

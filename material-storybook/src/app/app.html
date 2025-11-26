@@ -1,0 +1,150 @@
+<div class="app-shell">
+  <header class="top-bar">
+    <button type="button" class="icon-button" aria-label="חזרה">
+      <mat-icon>arrow_back</mat-icon>
+    </button>
+    <div class="top-bar__text">
+      <p class="top-bar__eyebrow">בקשה להכרה</p>
+      <p class="top-bar__title">במוגבלות</p>
+    </div>
+    <button type="button" class="profile-chip">
+      <mat-icon>person</mat-icon>
+      <span>אלכסנדרה</span>
+      <mat-icon>expand_more</mat-icon>
+    </button>
+  </header>
+
+  <section class="stepper" aria-label="צעדיי השאלון">
+    <div class="stepper__track">
+      <div class="stepper__progress" [style.--progress]="(progressRatio * 100) + '%'"></div>
+    </div>
+    <div class="stepper__items">
+      <button
+        type="button"
+        class="stepper__item"
+        *ngFor="let step of steps; let index = index"
+        [class.is-current]="step.status === 'current'"
+        [class.is-complete]="step.status === 'complete'"
+        aria-current="{{ step.status === 'current' ? 'step' : null }}"
+      >
+        <span class="stepper__badge">
+          <mat-icon *ngIf="step.status === 'complete'">check</mat-icon>
+          <span *ngIf="step.status !== 'complete'">{{ index + 1 }}</span>
+        </span>
+        <span class="stepper__label">{{ step.label }}</span>
+      </button>
+    </div>
+  </section>
+
+  <main class="content">
+    <section class="hero">
+      <p class="hero__subtitle">שאלון רמת תמיכה</p>
+      <h1>תנועה וניידות</h1>
+      <p class="hero__description">
+        ציין בשאלות הבאות איזה סוג של סיוע יעזור לך ביותר כיום.
+      </p>
+    </section>
+
+    <section class="info-card" aria-live="polite">
+      <div class="info-card__icon">
+        <mat-icon>info</mat-icon>
+      </div>
+      <div>
+        <p class="info-card__title">מיון ראשוני</p>
+        <p>
+          מכיוון שציינת כי אתה זקוק לסיוע בתחום תנועה וניידות, יוצגו בפניך כעת מספר פעולות
+          נפוצות הקשורות לכך.
+        </p>
+      </div>
+      <button type="button" class="info-card__action" aria-label="עוד מידע">
+        <mat-icon>open_in_new</mat-icon>
+      </button>
+    </section>
+
+    <article class="question-card" aria-labelledby="question-title">
+      <div class="question-card__heading">
+        <span class="question-card__chip">אין צורך</span>
+        <div>
+          <p id="question-title" class="question-card__title">שינוי של מנח גוף</p>
+          <p class="question-card__subtitle">
+            עד כמה אתה צריך עזרה ביכולת לשנות את המצב של הגוף, בלי טיפול?
+          </p>
+          <p class="question-card__helper">
+            לדוגמה: לעבור משכיבה לישיבה, לעמוד אחרי ישיבה ממושכת או להתכופף.
+          </p>
+        </div>
+      </div>
+
+      <section class="question-card__section" aria-label="סוג הסיוע">
+        <header>
+          <p class="question-card__section-title">סוג הסיוע</p>
+          <button type="button" class="question-card__link">
+            <mat-icon>help</mat-icon>
+            הסברים ודוגמאות
+          </button>
+        </header>
+        <div class="assistance-options" role="group">
+          <button
+            type="button"
+            *ngFor="let option of assistanceOptions"
+            class="assistance-options__item"
+            [class.is-selected]="option.value === selectedAssistance"
+            (click)="selectAssistance(option.value)"
+          >
+            <span class="assistance-options__label">{{ option.label }}</span>
+            <span class="assistance-options__helper">{{ option.helper }}</span>
+            <mat-icon>chevron_left</mat-icon>
+          </button>
+        </div>
+      </section>
+
+      <section class="question-card__section" aria-label="תדירות סיוע">
+        <p class="question-card__section-title">תדירות סיוע</p>
+        <div class="frequency-selector" role="group">
+          <button
+            type="button"
+            *ngFor="let option of frequencyOptions"
+            class="frequency-selector__item"
+            [class.is-selected]="option.value === selectedFrequency"
+            (click)="selectFrequency(option.value)"
+          >
+            {{ option.label }}
+          </button>
+        </div>
+      </section>
+
+      <footer class="quick-links">
+        <button
+          type="button"
+          class="quick-links__item"
+          *ngFor="let link of quickLinks"
+        >
+          <mat-icon>{{ link.icon }}</mat-icon>
+          <span>{{ link.label }}</span>
+          <mat-icon class="quick-links__chevron">chevron_left</mat-icon>
+        </button>
+      </footer>
+    </article>
+
+    <section class="more-questions" aria-label="שאלות נוספות">
+      <h2>שאלות נוספות בתחום</h2>
+      <div class="more-questions__list">
+        <button type="button" *ngFor="let title of secondaryQuestions" class="pill">
+          {{ title }}
+          <mat-icon>chevron_left</mat-icon>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="actions">
+    <button mat-button color="primary" type="button">
+      <mat-icon>arrow_back</mat-icon>
+      אחורה
+    </button>
+    <button mat-flat-button color="primary" type="button">
+      הבא
+      <mat-icon>chevron_left</mat-icon>
+    </button>
+  </footer>
+</div>

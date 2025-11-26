@@ -1,0 +1,277 @@
+// MOLSA Brand Tokens - Material Design 3
+// Converted from JSON Design Tokens to SCSS
+// Generated for Angular Material M3 compatibility
+
+// ============================================================================
+// BRAND COLOR SYSTEM - MOLSA Light Theme
+// ============================================================================
+// Based on M3 Color Roles - Light Mode
+
+// Primary Colors
+$brand-color-primary: #403bfd;
+$brand-color-on-primary: #ffffff;
+$brand-color-primary-container: #f1f5f9;
+$brand-color-on-primary-container: #334155;
+
+// Secondary Colors  
+$brand-color-secondary: #5a5b83;
+$brand-color-on-secondary: #ffffff;
+$brand-color-secondary-container: #e1dfff;
+$brand-color-on-secondary-container: #17173c;
+
+// Tertiary Colors
+$brand-color-tertiary: #00ccac;
+$brand-color-on-tertiary: #ffffff;
+$brand-color-tertiary-container: #eefffa;
+$brand-color-on-tertiary-container: #038272;
+
+// Error Colors
+$brand-color-error: #b3261e;
+$brand-color-on-error: #ffffff;
+$brand-color-error-container: #f9dedc;
+$brand-color-on-error-container: #852221;
+
+// Background & Surface Colors
+$brand-color-background: #f8fafc;
+$brand-color-on-background: #334155;
+$brand-color-surface: #ffffff;
+$brand-color-on-surface: #334155;
+
+// Surface Variants
+$brand-color-surface-variant: #e7e0ec;
+$brand-color-on-surface-variant: #334155;
+$brand-color-surface-dim: #ded8e1;
+$brand-color-surface-bright: #f6fafe;
+$brand-color-surface-container-lowest: #ffffff;
+$brand-color-surface-container-low: #f0f4f8;
+$brand-color-surface-container: #eaeef2;
+$brand-color-surface-container-high: #e5e9ed;
+$brand-color-surface-container-highest: #dfe3e7;
+
+// Outline Colors
+$brand-color-outline: #7f7fad;
+$brand-color-outline-variant: #e1dfff;
+
+// Inverse Colors
+$brand-color-inverse-surface: #334155;
+$brand-color-inverse-on-surface: #ffffff;
+$brand-color-inverse-primary: #c1c1ff;
+
+// Shadow & Scrim
+$brand-color-shadow: #000000;
+$brand-color-scrim: #000000;
+
+// Fixed Colors (new in M3)
+$brand-color-primary-fixed: #eaddff;
+$brand-color-on-primary-fixed: #13144a;
+$brand-color-primary-fixed-dim: #c1c1ff;
+$brand-color-on-primary-fixed-variant: #404178;
+
+$brand-color-secondary-fixed: #e1e0ff;
+$brand-color-on-secondary-fixed: #13144b;
+$brand-color-secondary-fixed-dim: #c0c1ff;
+$brand-color-on-secondary-fixed-variant: #3f4178;
+
+$brand-color-tertiary-fixed: #c6fff1;
+$brand-color-on-tertiary-fixed: #0c554d;
+$brand-color-tertiary-fixed-dim: #eefffa;
+$brand-color-on-tertiary-fixed-variant: #08675d;
+
+// Extended Colors - Warning (custom for MOLSA)
+$brand-color-warning: #b64707;
+$brand-color-on-warning: #ffffff;
+$brand-color-warning-container: #ffdbcd;
+$brand-color-on-warning-container: #71361b;
+
+// ============================================================================
+// TYPOGRAPHY SYSTEM - MOLSA Brand
+// ============================================================================
+// Font Families
+$brand-font-family-primary: 'Inter', sans-serif;
+$brand-font-family-secondary: 'Roboto', sans-serif;
+
+// Font Weights
+$brand-font-weight-regular: 400;
+$brand-font-weight-medium: 500;
+$brand-font-weight-bold: 700;
+
+// Display Styles
+$brand-typescale-display-large-size: 3.75rem;    // 60px
+$brand-typescale-display-large-line-height: 4.5rem;  // 72px
+$brand-typescale-display-large-weight: $brand-font-weight-regular;
+$brand-typescale-display-large-font: $brand-font-family-primary;
+
+$brand-typescale-display-medium-size: 3rem;      // 48px
+$brand-typescale-display-medium-line-height: 3.75rem;  // 60px
+$brand-typescale-display-medium-weight: $brand-font-weight-regular;
+$brand-typescale-display-medium-font: $brand-font-family-primary;
+
+$brand-typescale-display-small-size: 2.5rem;     // 40px
+$brand-typescale-display-small-line-height: 3rem;    // 48px
+$brand-typescale-display-small-weight: $brand-font-weight-regular;
+$brand-typescale-display-small-font: $brand-font-family-primary;
+
+// Headline Styles
+$brand-typescale-headline-large-size: 2rem;      // 32px
+$brand-typescale-headline-large-line-height: 2.5rem;  // 40px
+$brand-typescale-headline-large-weight: $brand-font-weight-regular;
+$brand-typescale-headline-large-font: $brand-font-family-primary;
+
+$brand-typescale-headline-medium-size: 1.5rem;   // 24px
+$brand-typescale-headline-medium-line-height: 2rem;   // 32px
+$brand-typescale-headline-medium-weight: $brand-font-weight-regular;
+$brand-typescale-headline-medium-font: $brand-font-family-primary;
+
+$brand-typescale-headline-small-size: 1.5rem;    // 24px
+$brand-typescale-headline-small-line-height: 2rem;    // 32px
+$brand-typescale-headline-small-weight: $brand-font-weight-regular;
+$brand-typescale-headline-small-font: $brand-font-family-primary;
+
+// Title Styles
+$brand-typescale-title-large-size: 1.25rem;      // 20px
+$brand-typescale-title-large-line-height: 1.5rem;    // 24px
+$brand-typescale-title-large-weight: $brand-font-weight-regular;
+$brand-typescale-title-large-font: $brand-font-family-primary;
+
+$brand-typescale-title-medium-size: 1.125rem;    // 18px
+$brand-typescale-title-medium-line-height: 1.25rem;  // 20px
+$brand-typescale-title-medium-weight: $brand-font-weight-medium;
+$brand-typescale-title-medium-font: $brand-font-family-secondary;
+
+$brand-typescale-title-small-size: 1.25rem;      // 20px
+$brand-typescale-title-small-line-height: 1.5rem;    // 24px
+$brand-typescale-title-small-weight: $brand-font-weight-medium;
+$brand-typescale-title-small-font: $brand-font-family-secondary;
+
+// Label Styles
+$brand-typescale-label-large-size: 0.875rem;     // 14px
+$brand-typescale-label-large-line-height: 1.25rem;   // 20px
+$brand-typescale-label-large-weight: $brand-font-weight-medium;
+$brand-typescale-label-large-font: $brand-font-family-secondary;
+
+$brand-typescale-label-medium-size: 0.75rem;     // 12px
+$brand-typescale-label-medium-line-height: 1rem;     // 16px
+$brand-typescale-label-medium-weight: $brand-font-weight-medium;
+$brand-typescale-label-medium-font: $brand-font-family-secondary;
+
+$brand-typescale-label-small-size: 0.75rem;      // 12px
+$brand-typescale-label-small-line-height: 1rem;      // 16px
+$brand-typescale-label-small-weight: $brand-font-weight-medium;
+$brand-typescale-label-small-font: $brand-font-family-secondary;
+
+// Body Styles
+$brand-typescale-body-large-size: 1rem;          // 16px
+$brand-typescale-body-large-line-height: 1.5rem;     // 24px
+$brand-typescale-body-large-weight: $brand-font-weight-regular;
+$brand-typescale-body-large-font: $brand-font-family-secondary;
+
+$brand-typescale-body-medium-size: 0.875rem;     // 14px
+$brand-typescale-body-medium-line-height: 1.25rem;   // 20px
+$brand-typescale-body-medium-weight: $brand-font-weight-regular;
+$brand-typescale-body-medium-font: $brand-font-family-secondary;
+
+$brand-typescale-body-small-size: 0.75rem;       // 12px
+$brand-typescale-body-small-line-height: 1rem;       // 16px
+$brand-typescale-body-small-weight: $brand-font-weight-regular;
+$brand-typescale-body-small-font: $brand-font-family-secondary;
+
+// ============================================================================
+// ELEVATION SYSTEM - MOLSA Brand
+// ============================================================================
+// M3 Elevation Levels (Light Mode)
+$brand-elevation-0: none;
+$brand-elevation-1: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+$brand-elevation-2: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+$brand-elevation-3: 0px 4px 8px 3px rgba(0, 0, 0, 0.15), 0px 1px 3px 0px rgba(0, 0, 0, 0.3);
+$brand-elevation-4: 0px 6px 10px 4px rgba(0, 0, 0, 0.15), 0px 2px 3px 0px rgba(0, 0, 0, 0.3);
+$brand-elevation-5: 0px 8px 12px 6px rgba(0, 0, 0, 0.15), 0px 4px 4px 0px rgba(0, 0, 0, 0.3);
+
+// ============================================================================
+// SHAPE SYSTEM - MOLSA Brand
+// ============================================================================
+// M3 Corner Radius Scale
+$brand-shape-corner-none: 0rem;
+$brand-shape-corner-extra-small: 0.25rem;   // 4px
+$brand-shape-corner-small: 0.5rem;          // 8px
+$brand-shape-corner-medium: 0.75rem;        // 12px
+$brand-shape-corner-large: 1rem;            // 16px
+$brand-shape-corner-extra-large: 1.25rem;   // 20px
+$brand-shape-corner-extra-extra-large: 1.5rem;  // 24px
+$brand-shape-corner-full: 62.5rem;          // 1000px (pill shape)
+
+// ============================================================================
+// SPACING SYSTEM - MOLSA Brand
+// ============================================================================
+// M3 Spacing Scale (4dp grid base)
+$brand-spacing-0: 0px;
+$brand-spacing-1: 4px;      // xs
+$brand-spacing-2: 8px;      // sm
+$brand-spacing-3: 12px;
+$brand-spacing-4: 16px;     // md
+$brand-spacing-5: 20px;
+$brand-spacing-6: 24px;
+$brand-spacing-7: 28px;
+$brand-spacing-8: 32px;     // lg
+$brand-spacing-10: 40px;
+$brand-spacing-12: 48px;
+$brand-spacing-16: 64px;    // xl
+
+// ============================================================================
+// STATE LAYER SYSTEM
+// ============================================================================
+// M3 State Layer Opacities (same across all brands)
+$brand-state-hover-opacity: 0.08;
+$brand-state-focus-opacity: 0.12;
+$brand-state-pressed-opacity: 0.12;
+$brand-state-dragged-opacity: 0.16;
+$brand-state-disabled-opacity: 0.38;
+
+// ============================================================================
+// MOTION SYSTEM
+// ============================================================================
+// M3 Motion Durations
+$brand-motion-duration-short1: 50ms;
+$brand-motion-duration-short2: 100ms;
+$brand-motion-duration-short3: 150ms;
+$brand-motion-duration-short4: 200ms;
+$brand-motion-duration-medium1: 250ms;
+$brand-motion-duration-medium2: 300ms;
+$brand-motion-duration-medium3: 350ms;
+$brand-motion-duration-medium4: 400ms;
+$brand-motion-duration-long1: 450ms;
+$brand-motion-duration-long2: 500ms;
+$brand-motion-duration-long3: 550ms;
+$brand-motion-duration-long4: 600ms;
+
+// M3 Motion Easing Curves
+$brand-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+$brand-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+$brand-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+$brand-motion-easing-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15);
+$brand-motion-easing-legacy: cubic-bezier(0.4, 0, 0.2, 1);
+
+// ============================================================================
+// COMPONENT-SPECIFIC TOKENS
+// ============================================================================
+
+// Button Tokens
+$brand-comp-button-height: 40px;
+$brand-comp-button-small-height: 32px;
+$brand-comp-button-padding-horizontal: 24px;
+$brand-comp-button-padding-horizontal-with-icon: 16px;
+$brand-comp-button-icon-size: 18px;
+$brand-comp-button-shape: $brand-shape-corner-full;
+
+// Radio Button Tokens
+$brand-comp-radio-size: 20px;
+$brand-comp-radio-icon-size: 10px;
+$brand-comp-radio-state-layer-size: 40px;
+
+// Card Tokens
+$brand-comp-card-shape: $brand-shape-corner-medium;
+$brand-comp-card-elevation: $brand-elevation-1;
+$brand-comp-card-elevated-elevation: $brand-elevation-1;
+$brand-comp-card-filled-elevation: $brand-elevation-0;
+$brand-comp-card-outlined-elevation: $brand-elevation-0;
+
+

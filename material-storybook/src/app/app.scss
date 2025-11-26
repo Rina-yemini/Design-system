@@ -1,0 +1,432 @@
+@use '@angular/material' as mat;
+
+$primary: #2165f5;
+$primary-dark: #0f3f9c;
+$surface: #f4f6fb;
+$surface-strong: #eef3ff;
+$border: #d9e4ff;
+$text: #0f1c3f;
+$muted: #6f7996;
+$shadow: 0 25px 45px rgba(15, 28, 63, 0.12);
+
+:host {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background: $surface;
+  padding: 1.5rem 1rem 3rem;
+  direction: rtl;
+  color: $text;
+  font-family: 'Heebo', 'Rubik', 'Assistant', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.app-shell {
+  width: min(424px, 100%);
+  background: var(--mat-sys-surface, #fff);
+  border-radius: 28px;
+  box-shadow: $shadow;
+  padding: 1.5rem 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.icon-button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid $border;
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  color: $primary-dark;
+  cursor: pointer;
+}
+
+.top-bar__text {
+  flex: 1;
+}
+
+.top-bar__eyebrow {
+  margin: 0;
+  color: $muted;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.top-bar__title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: none;
+  background: $surface-strong;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font-weight: 600;
+  color: $primary-dark;
+  cursor: pointer;
+}
+
+.profile-chip mat-icon {
+  font-size: 18px;
+}
+
+.stepper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stepper__track {
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: $border;
+  position: relative;
+  overflow: hidden;
+}
+
+.stepper__progress {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, $primary 0%, #60a0ff 100%);
+  width: var(--progress, 33%);
+  transition: width 0.3s ease;
+}
+
+.stepper__items {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.stepper__item {
+  flex: 1;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: $muted;
+  cursor: pointer;
+  text-align: right;
+}
+
+.stepper__item.is-current {
+  color: $primary-dark;
+  font-weight: 600;
+}
+
+.stepper__item.is-complete .stepper__badge {
+  background: $primary;
+  color: #fff;
+}
+
+.stepper__badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid $border;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  background: #fff;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero {
+  text-align: right;
+}
+
+.hero__subtitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: $primary-dark;
+}
+
+.hero h1 {
+  margin: 0.2rem 0;
+  font-size: 1.65rem;
+  font-weight: 800;
+}
+
+.hero__description {
+  margin: 0;
+  color: $muted;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.info-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 22px;
+  background: $surface-strong;
+  border: 1px solid $border;
+  align-items: center;
+}
+
+.info-card__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  color: $primary;
+  box-shadow: inset 0 0 0 1px rgba(33, 101, 245, 0.1);
+}
+
+.info-card__title {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+}
+
+.info-card p {
+  margin: 0;
+  color: $muted;
+  line-height: 1.4;
+}
+
+.info-card__action {
+  border: none;
+  background: transparent;
+  color: $primary-dark;
+  cursor: pointer;
+}
+
+.question-card {
+  border-radius: 28px;
+  border: 1px solid $border;
+  background: #fff;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-shadow: 0 12px 30px rgba(10, 33, 84, 0.08);
+}
+
+.question-card__heading {
+  display: flex;
+  gap: 1rem;
+}
+
+.question-card__chip {
+  align-self: flex-start;
+  background: $surface;
+  border-radius: 999px;
+  padding: 0.15rem 0.9rem;
+  font-size: 0.85rem;
+  color: $muted;
+  border: 1px dashed $border;
+}
+
+.question-card__title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: $text;
+}
+
+.question-card__subtitle {
+  margin: 0.15rem 0;
+  font-weight: 600;
+  color: $primary-dark;
+}
+
+.question-card__helper {
+  margin: 0;
+  color: $muted;
+  line-height: 1.4;
+}
+
+.question-card__section header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.question-card__section-title {
+  margin: 0;
+  font-weight: 700;
+  color: $text;
+}
+
+.question-card__link {
+  border: none;
+  background: transparent;
+  color: $primary-dark;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.assistance-options {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.assistance-options__item {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid $border;
+  padding: 0.9rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: $surface;
+  color: $text;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.assistance-options__item mat-icon {
+  color: $primary-dark;
+}
+
+.assistance-options__item.is-selected {
+  border-color: $primary;
+  background: rgba(33, 101, 245, 0.08);
+  color: $primary-dark;
+}
+
+.assistance-options__label {
+  font-weight: 700;
+}
+
+.assistance-options__helper {
+  color: $muted;
+  font-size: 0.85rem;
+}
+
+.frequency-selector {
+  margin-top: 0.75rem;
+  background: $surface;
+  padding: 0.4rem;
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+@media (min-width: 360px) {
+  .frequency-selector {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.frequency-selector__item {
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 0.5rem;
+  background: transparent;
+  font-weight: 600;
+  color: $muted;
+  cursor: pointer;
+}
+
+.frequency-selector__item.is-selected {
+  background: #fff;
+  color: $primary-dark;
+  box-shadow: inset 0 0 0 1px $border;
+}
+
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.quick-links__item {
+  border: 1px solid $border;
+  border-radius: 18px;
+  padding: 0.6rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: $surface;
+  color: $primary-dark;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.quick-links__chevron {
+  margin-inline-start: auto;
+  color: $muted;
+}
+
+.more-questions {
+  border-radius: 24px;
+  padding: 1.25rem;
+  background: $surface-strong;
+  border: 1px solid $border;
+}
+
+.more-questions h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: $primary-dark;
+}
+
+.more-questions__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pill {
+  border: none;
+  border-radius: 16px;
+  padding: 0.65rem 0.9rem;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px $border;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: $text;
+  cursor: pointer;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.actions button {
+  font-weight: 700;
+}
+
+mat-icon {
+  font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+}

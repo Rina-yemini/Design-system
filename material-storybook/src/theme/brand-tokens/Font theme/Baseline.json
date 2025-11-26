@@ -1,0 +1,38 @@
+{
+  "Static": {
+    "Font": {
+      "Brand": {
+        "$type": "text",
+        "$value": "Rubik"
+      },
+      "Plain": {
+        "$type": "text",
+        "$value": "Rubik"
+      }
+    },
+    "Weight": {
+      "Regular": {
+        "$type": "text",
+        "$value": "Regular"
+      },
+      "Medium": {
+        "$type": "text",
+        "$value": "Medium"
+      },
+      "Bold": {
+        "$type": "text",
+        "$value": "Bold"
+      }
+    }
+  },
+  "Tracking": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "0.006rem"
+    },
+    "None": {
+      "$type": "dimension",
+      "$value": "0rem"
+    }
+  }
+}

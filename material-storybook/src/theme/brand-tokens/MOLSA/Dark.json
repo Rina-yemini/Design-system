@@ -1,0 +1,218 @@
+{
+  "Schemes": {
+    "Primary": {
+      "$type": "color",
+      "$value": "#c1c1ff"
+    },
+    "Surface Tint": {
+      "$type": "color",
+      "$value": "#c1c1ff"
+    },
+    "On Primary": {
+      "$type": "color",
+      "$value": "#292a60"
+    },
+    "Primary Container": {
+      "$type": "color",
+      "$value": "#404178"
+    },
+    "On Primary Container": {
+      "$type": "color",
+      "$value": "#e1dfff"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#c0c1ff"
+    },
+    "On Secondary": {
+      "$type": "color",
+      "$value": "#292a60"
+    },
+    "Secondary Container": {
+      "$type": "color",
+      "$value": "#3f4178"
+    },
+    "On Secondary Container": {
+      "$type": "color",
+      "$value": "#e1e0ff"
+    },
+    "Tertiary": {
+      "$type": "color",
+      "$value": "#83d5c5"
+    },
+    "On Tertiary": {
+      "$type": "color",
+      "$value": "#003730"
+    },
+    "Tertiary Container": {
+      "$type": "color",
+      "$value": "#005046"
+    },
+    "On Tertiary Container": {
+      "$type": "color",
+      "$value": "#9ff2e1"
+    },
+    "Error": {
+      "$type": "color",
+      "$value": "#ffb4ab"
+    },
+    "On Error": {
+      "$type": "color",
+      "$value": "#561e19"
+    },
+    "Error Container": {
+      "$type": "color",
+      "$value": "#73342d"
+    },
+    "On Error Container": {
+      "$type": "color",
+      "$value": "#ffdad5"
+    },
+    "Background": {
+      "$type": "color",
+      "$value": "#131318"
+    },
+    "On Background": {
+      "$type": "color",
+      "$value": "#e4e1e9"
+    },
+    "Surface": {
+      "$type": "color",
+      "$value": "#0f1417"
+    },
+    "On Surface": {
+      "$type": "color",
+      "$value": "#dfe3e7"
+    },
+    "Surface Variant": {
+      "$type": "color",
+      "$value": "#43474e"
+    },
+    "On Surface Variant": {
+      "$type": "color",
+      "$value": "#c3c6cf"
+    },
+    "Outline": {
+      "$type": "color",
+      "$value": "#8d9199"
+    },
+    "Outline Variant": {
+      "$type": "color",
+      "$value": "#43474e"
+    },
+    "Shadow": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "Scrim": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "Inverse Surface": {
+      "$type": "color",
+      "$value": "#dfe3e7"
+    },
+    "Inverse On Surface": {
+      "$type": "color",
+      "$value": "#2c3134"
+    },
+    "Inverse Primary": {
+      "$type": "color",
+      "$value": "#585992"
+    },
+    "Primary Fixed": {
+      "$type": "color",
+      "$value": "#e1dfff"
+    },
+    "On Primary Fixed": {
+      "$type": "color",
+      "$value": "#13144a"
+    },
+    "Primary Fixed Dim": {
+      "$type": "color",
+      "$value": "#c1c1ff"
+    },
+    "On Primary Fixed Variant": {
+      "$type": "color",
+      "$value": "#404178"
+    },
+    "Secondary Fixed": {
+      "$type": "color",
+      "$value": "#e1e0ff"
+    },
+    "On Secondary Fixed": {
+      "$type": "color",
+      "$value": "#13144b"
+    },
+    "Secondary Fixed Dim": {
+      "$type": "color",
+      "$value": "#c0c1ff"
+    },
+    "On Secondary Fixed Variant": {
+      "$type": "color",
+      "$value": "#3f4178"
+    },
+    "Tertiary Fixed": {
+      "$type": "color",
+      "$value": "#9ff2e1"
+    },
+    "On Tertiary Fixed": {
+      "$type": "color",
+      "$value": "#00201b"
+    },
+    "Tertiary Fixed Dim": {
+      "$type": "color",
+      "$value": "#83d5c5"
+    },
+    "On Tertiary Fixed Variant": {
+      "$type": "color",
+      "$value": "#005046"
+    },
+    "Surface Dim": {
+      "$type": "color",
+      "$value": "#0f1417"
+    },
+    "Surface Bright": {
+      "$type": "color",
+      "$value": "#353a3d"
+    },
+    "Surface Container Lowest": {
+      "$type": "color",
+      "$value": "#0a0f12"
+    },
+    "Surface Container Low": {
+      "$type": "color",
+      "$value": "#171c1f"
+    },
+    "Surface Container": {
+      "$type": "color",
+      "$value": "#1b2023"
+    },
+    "Surface Container High": {
+      "$type": "color",
+      "$value": "#262b2e"
+    },
+    "Surface Container Highest": {
+      "$type": "color",
+      "$value": "#313539"
+    }
+  },
+  "Extended Colors": {
+    "Warning": {
+      "$type": "color",
+      "$value": "#ffb597"
+    },
+    "On Warning": {
+      "$type": "color",
+      "$value": "#552107"
+    },
+    "Warning Container": {
+      "$type": "color",
+      "$value": "#71361b"
+    },
+    "On Warning Container": {
+      "$type": "color",
+      "$value": "#ffdbcd"
+    }
+  }
+}

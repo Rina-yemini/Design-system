@@ -1,0 +1,132 @@
+// Material Design 3 Button - Simplified version for Storybook
+// Using MOLSA Brand Tokens
+
+@use '../../../theme/m3-tokens' as m3;
+
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: m3.$md-sys-shape-corner-full;
+  font-family: m3.$md-sys-typescale-label-large-font;
+  font-size: m3.$md-sys-typescale-label-large-size;
+  font-weight: m3.$md-sys-typescale-label-large-weight;
+  line-height: m3.$md-sys-typescale-label-large-line-height;
+  cursor: pointer;
+  user-select: none;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  transition: all m3.$md-sys-motion-duration-short4 m3.$md-sys-motion-easing-standard;
+
+  &__state-layer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: m3.$md-sys-spacing-2;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  &__label {
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: m3.$md-comp-button-icon-size;
+    height: m3.$md-comp-button-icon-size;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &--regular {
+    height: m3.$md-comp-button-height;
+    padding: m3.$md-sys-spacing-2 m3.$md-comp-button-padding-horizontal;
+
+    &.button--icon-only {
+      width: m3.$md-comp-button-height;
+      padding: m3.$md-sys-spacing-2;
+    }
+  }
+
+  &--small {
+    height: m3.$md-comp-button-small-height;
+    padding: m3.$md-sys-spacing-2 m3.$md-comp-button-padding-horizontal-with-icon;
+    font-family: m3.$md-sys-typescale-label-medium-font;
+    font-size: m3.$md-sys-typescale-label-medium-size;
+    font-weight: m3.$md-sys-typescale-label-medium-weight;
+    line-height: m3.$md-sys-typescale-label-medium-line-height;
+
+    &.button--icon-only {
+      width: m3.$md-comp-button-small-height;
+      padding: m3.$md-sys-spacing-2;
+    }
+  }
+
+  &--filled {
+    background-color: m3.$md-sys-color-primary;
+    color: m3.$md-sys-color-on-primary;
+
+    &:hover:not(.button--disabled) {
+      opacity: calc(1 - #{m3.$md-sys-state-hover-opacity});
+    }
+  }
+
+  &--outlined {
+    background-color: transparent;
+    border: 1px solid m3.$md-sys-color-outline;
+    color: m3.$md-sys-color-primary;
+
+    &:hover:not(.button--disabled) {
+      background-color: rgba(m3.$md-sys-color-primary, m3.$md-sys-state-hover-opacity);
+    }
+  }
+
+  &--text {
+    background-color: transparent;
+    color: m3.$md-sys-color-primary;
+    padding-left: m3.$md-sys-spacing-3;
+    padding-right: m3.$md-sys-spacing-3;
+
+    &:hover:not(.button--disabled) {
+      background-color: rgba(m3.$md-sys-color-primary, m3.$md-sys-state-hover-opacity);
+    }
+  }
+
+  &--tonal {
+    background-color: m3.$md-sys-color-secondary-container;
+    color: m3.$md-sys-color-on-secondary-container;
+
+    &:hover:not(.button--disabled) {
+      opacity: calc(1 - #{m3.$md-sys-state-hover-opacity});
+    }
+  }
+
+  &--elevated {
+    background-color: m3.$md-sys-color-surface-container-low;
+    color: m3.$md-sys-color-primary;
+    box-shadow: m3.$md-sys-elevation-1;
+
+    &:hover:not(.button--disabled) {
+      box-shadow: m3.$md-sys-elevation-2;
+    }
+  }
+
+  &--disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.38;
+  }
+}
+
